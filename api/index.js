@@ -9,6 +9,9 @@ app.get("/", (req, res) => {
   res.json({ message: "Hello World from Express 🚀 as Serverless API!" });
 });
 
+// API main route
+app.use("/api", require("./routes"));
+
 // Run only when executed directly (local dev)
 if (require.main === module) {
   const PORT = 3000; // Change this if necessary
