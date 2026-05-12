@@ -1,6 +1,9 @@
 # Express JS Centralized Error Handling
 Instead of manual try/catch, this uses a centralized function.
 
+## Preview
+![Apixer Preview](preview.png)
+
 ## Steps:
 1. Clone this repository: `git clone https://github.com/khianvictorycalderon/express-js-centralized-error-handling.git`
 2. Go to your postgresql admin and create a table by running:
