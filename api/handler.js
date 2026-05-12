@@ -3,14 +3,11 @@ const databaseHandler = (fn) => {
         try {
             await fn(req, res, next);
         } catch (err) {
-
-            // Normalize ANY error into a safe format
-            const normalizedError = {
-                message: err?.message || "Internal Server Error",
-                statusCode: err?.statusCode || 500
-            };
-
-            next(normalizedError);
+            const error = new Error(err?.message || "Internal Server Error");
+            error.statusCode = err?.statusCode || 500;
+            next(error);
         }
     };
 };
+
+module.exports = databaseHandler;
