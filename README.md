@@ -14,7 +14,7 @@ You don’t need to install anything manually, as all dependencies are already m
 This section is provided for reference only, to give you insight into how the project was set up.
 
 ## Dependencies
-- `npm install express cors`
+- `npm install express cors pg`
 - `npm install nodemon --save-dev`
 
 ## Configuration
