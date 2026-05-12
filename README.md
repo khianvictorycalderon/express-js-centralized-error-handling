@@ -3,8 +3,31 @@ Instead of manual try/catch, this uses a centralized function.
 
 ## Steps:
 1. Clone this repository: `git clone https://github.com/khianvictorycalderon/express-js-centralized-error-handling.git`
-2. Run `npm install` to install necessary packages.
-3. Run `npm run dev` to test your backend.
+2. Go to your postgresql admin and create a table by running:
+    ```sql
+    CREATE TABLE users (
+        id SERIAL PRIMARY KEY,
+        first_name VARCHAR(200) NOT NULL,
+        last_name VARCHAR(200) NOT NULL,
+        age INT
+    );
+
+    INSERT INTO users (first_name, last_name, age) VALUES
+    ('John', 'Doe', 25),
+    ('Maria', 'Santos', 22),
+    ('James', 'Reyes', 30),
+    ('Anna', 'Cruz', 19),
+    ('Michael', 'Garcia', 28),
+    ('Sophia', 'Lopez', 24),
+    ('Daniel', 'Fernandez', 27);
+    ```
+3. Create an `.env` file that contains:
+    ```env
+    DATABASE_URL=postgresql://USER:PASSWORD@HOST:PORT/DATABASE
+    ```
+    *NOTE: Replace with actual data or credentials*
+4. Run `npm install` to install necessary packages.
+5. Run `npm run dev` to test your backend.
 
 ---
 
